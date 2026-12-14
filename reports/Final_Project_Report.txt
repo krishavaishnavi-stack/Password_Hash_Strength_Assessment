@@ -1,0 +1,50 @@
+PROJECT TITLE:
+PASSWORD-HASH STRENGTH ASSESSMENT
+
+1. INTRODUCTION
+This project evaluates password strength and
+compares password hashing algorithms.
+
+2. OBJECTIVES
+- Understand password hashing.
+- Perform controlled dictionary auditing.
+- Compare SHA-256, bcrypt and Argon2id.
+- Understand the importance of salting.
+- Recommend secure password storage.
+
+3. TOOLS USED
+- Windows 11
+- Python 3.14.6
+- John the Ripper
+- SHA-256
+- bcrypt
+- Argon2id
+
+4. IMPLEMENTATION
+- Generated six synthetic password hashes.
+- Created a test dictionary.
+- Performed dictionary auditing.
+- Built a password strength checker.
+- Demonstrated password salting.
+- Benchmarked three hashing algorithms.
+
+5. RESULTS
+- Six sample hashes tested.
+- Five passwords identified.
+- One password remained unidentified
+  using the test dictionary.
+- Compared three hashing algorithms.
+- Repeated timing measurements five times.
+
+6. SECURITY RECOMMENDATIONS
+- Use long, unique passwords.
+- Avoid common passwords.
+- Use Argon2id or bcrypt for password storage.
+- Generate a unique random salt for each password.
+- Apply appropriate password-hashing parameters.
+
+7. CONCLUSION
+The project demonstrates the importance of
+password strength, secure hashing and salting.
+Argon2id and bcrypt are more appropriate
+for password storage than plain SHA-256.

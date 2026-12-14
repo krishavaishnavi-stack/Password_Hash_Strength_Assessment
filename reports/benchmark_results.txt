@@ -1,0 +1,14 @@
+REPEATED PASSWORD HASHING BENCHMARK
+-----------------------------------
+
+SHA-256
+Individual times (ms): [0.032, 0.002, 0.001, 0.001, 0.001]
+Average time (ms): 0.007
+
+bcrypt
+Individual times (ms): [197.605, 200.193, 199.529, 219.596, 201.115]
+Average time (ms): 203.607
+
+Argon2id
+Individual times (ms): [61.726, 49.424, 48.718, 48.881, 50.199]
+Average time (ms): 51.79

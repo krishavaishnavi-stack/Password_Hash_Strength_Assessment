@@ -1,0 +1,36 @@
+PROJECT: PASSWORD-HASH STRENGTH ASSESSMENT
+
+1. TOOLS USED
+- Windows 11
+- Python 3.14.6
+- John the Ripper 1.9.0
+- bcrypt
+- Argon2id
+
+2. DICTIONARY ATTACK RESULTS
+- Total sample hashes: 6
+- Passwords recovered: 5
+- Passwords remaining: 1
+- Test performed using a sample dictionary.
+
+3. PASSWORD HASHING COMPARISON
+- SHA-256: 0.042 ms
+- bcrypt: 208.309 ms
+- Argon2id: 58.203 ms
+
+4. PASSWORD SALTING
+- Two different random salts generated.
+- Same password produced different hashes.
+- Hashes were not identical.
+
+5. PASSWORD STRENGTH ANALYSIS
+- Tested six sample passwords.
+- Classified passwords based on length
+  and character variety.
+
+6. CONCLUSION
+Password security depends on password
+strength and secure password storage.
+Argon2id and bcrypt are preferable to
+plain SHA-256 for password storage.
+Unique salts help protect stored hashes.
